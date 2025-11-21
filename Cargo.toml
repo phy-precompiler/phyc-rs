@@ -8,3 +8,5 @@ repository = "https://github.com/phy-precompiler/phyc-rs"
 readme = "README.md"
 
 [dependencies]
+# `derive` feature must be enabled, otherwise #[derive(Parser)] won't work.
+clap = { version = "4.5.53", features = ["derive"] }
